@@ -2,7 +2,7 @@
 
 A project portfolio dashboard for PMO leads and delivery managers who want one place to see status, risk, budget, resources and priorities across a set of projects. It runs on generated sample data.
 
-Live demo: https://pmo-dashbard.vercel.app (static site, sample data only)
+Live demo: https://pmo-dashboard-omni.vercel.app (static site, sample data only). https://pmo.omnitest.dev also works. The typo address https://pmo-dashbard.vercel.app still resolves.
 
 ## What it does
 
