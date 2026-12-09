@@ -80,7 +80,7 @@ def render_portfolio_admin_section() -> None:
             "Session-only until you upload a file — or reset to the built-in sample portfolio."
         )
     with h2:
-        if st.button("Reset sample data", help="Restore the default demo portfolio (discards in-session edits)."):
+        if st.button("Reset sample data", help="Restore the default sample portfolio (discards in-session edits)."):
             reset_session_to_sample_bundle()
             st.rerun()
 
