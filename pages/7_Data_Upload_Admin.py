@@ -17,7 +17,7 @@ if uploaded is not None:
     ok, message = set_uploaded_data_bundle(uploaded)
     st.success(message) if ok else st.error(message)
 
-if st.button('Reset to Sample Demo Data'):
+if st.button('Reset to Sample Data'):
     reset_session_to_sample_bundle()
     st.success('Sample data loaded.')
     st.rerun()
